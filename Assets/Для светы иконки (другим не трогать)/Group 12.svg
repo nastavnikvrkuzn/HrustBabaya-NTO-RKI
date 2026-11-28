@@ -1,0 +1,28 @@
+<svg width="104" height="107" viewBox="0 0 104 107" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1.54999" width="99" height="99" rx="30" fill="url(#paint0_linear_5_105)"/>
+<g filter="url(#filter0_dd_5_105)">
+<path d="M33.55 43C35.0163 38.9852 37.7934 35.582 41.4327 33.3404C45.072 31.0989 49.3608 30.1499 53.606 30.6469C57.8513 31.1438 61.8049 33.0576 64.8281 36.0791C67.8513 39.1005 69.7675 43.0531 70.2669 47.298C70.7663 51.543 69.8198 55.8323 67.5803 59.4729C65.3409 63.1135 61.9393 65.8926 57.9254 67.3612C53.9114 68.8298 49.5194 68.9021 45.4593 67.5664C41.3992 66.2306 37.908 63.5649 35.55 60M33.55 43V30M33.55 43V44H47.55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke="#FF8800"/>
+</g>
+<defs>
+<filter id="filter0_dd_5_105" x="-1.14441e-05" y="0.450001" width="103.947" height="105.618" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="15.9"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.533333 0 0 0 0 0 0 0 0 0.85 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5_105"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="3.05"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.67 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_5_105" result="effect2_dropShadow_5_105"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_5_105" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_5_105" x1="51.05" y1="0" x2="51.05" y2="99" gradientUnits="userSpaceOnUse">
+<stop stop-color="#260B0B"/>
+<stop offset="1" stop-color="#5E3100"/>
+</linearGradient>
+</defs>
+</svg>
