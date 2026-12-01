@@ -7,6 +7,7 @@ TagManager:
   - Cucumber
   - JarTop
   - Knife
+  - CuttingBoard
   layers:
   - Default
   - TransparentFX

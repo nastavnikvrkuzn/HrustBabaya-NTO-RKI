@@ -1,0 +1,34 @@
+{
+  "orders": [
+    {
+      "customer": "Бабушка",
+      "note": "Мягкие огурчики без перца.",
+      "wantsPepper": false,
+      "deliveryLate": false,
+      "saltMin": 40,
+      "saltMax": 60,
+      "fee": 6,
+      "liquid": "рассол"
+    },
+    {
+      "customer": "Фермер",
+      "note": "Люблю поострее. Сосед тоже просил острые к празднику. Кому оставишь перец?",
+      "wantsPepper": true,
+      "deliveryLate": true,
+      "saltMin": 55,
+      "saltMax": 65,
+      "fee": 10,
+      "liquid": "маринад"
+    },
+    {
+      "customer": "Сосед",
+      "note": "К празднику нужны острые огурцы. Если перца не хватило, приму мягкие со скидкой.",
+      "wantsPepper": true,
+      "deliveryLate": true,
+      "saltMin": 45,
+      "saltMax": 55,
+      "fee": 14,
+      "liquid": "соус"
+    }
+  ]
+}

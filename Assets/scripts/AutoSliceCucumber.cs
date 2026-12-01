@@ -3,7 +3,7 @@ using UnityEngine;
 public class AutoSliceCucumber : MonoBehaviour
 {
     [Header("Настройки нарезки")]
-    public int slicesCount = 15;
+    public int slicesCount = 5;
     public float sliceRadius = 0.2f;
     public float sliceThickness = 0.015f;
     public AudioClip sliceSound;
